@@ -32,6 +32,7 @@ import tesla from "./company/tesla.png";
 import security from "./security.png";
 import farm from "./farm.png";
 import munjiti from "./munjiti.png"
+import endoville from "./endoville.png"
 
 import carrent from "./carrent.png";
 import jobit from "./jobit.png";
@@ -80,5 +81,6 @@ export {
   faith,
   farm,
   munjiti,
+  endoville,
   black,
 };

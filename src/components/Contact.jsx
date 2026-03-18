@@ -1,22 +1,15 @@
-import React, { useRef, useState, useEffect } from 'react'
+import React, { useState } from 'react'
 import { motion } from 'framer-motion';
 import { Dither } from './canvas';
-import emailjs from '@emailjs/browser';
 import { styles } from '../styles';
 
 const Contact = () => {
-  const formRef = useRef();
   const [form, setForm] = useState({
     name: '',
     email: '',
     message: '',
   });
   const [loading, setLoading] = useState(false);
-
-  useEffect(() => {
-    // Initialize EmailJS
-    emailjs.init("HXIyfXQPu-xo_gFv-"); // Replace with your actual public key
-  }, []);
 
   const handleChange = (e) => {
     const { target } = e;
@@ -32,36 +25,20 @@ const Contact = () => {
     e.preventDefault();
     setLoading(true);
 
-    emailjs
-      .send(
-        'service_rwmlqp8', // Replace with your EmailJS service ID
-        'template_h9o39zu', // Replace with your EmailJS template ID
-        {
-          from_name: form.name,
-          to_name: 'Guntu IT Solutions',
-          from_email: form.email,
-          to_email: 'cheruiyotfabian@gmail.com',
-          message: form.message,
-        },
-        'HXIyfXQPu-xo_gFv-' // Replace with your EmailJS public key
-      )
-      .then(
-        () => {
-          setLoading(false);
-          alert('Thank you. I will get back to you as soon as possible.');
+    const whatsappMessage = `Hello Guntu IT Solutions,
 
-          setForm({
-            name: '',
-            email: '',
-            message: '',
-          });
-        },
-        (error) => {
-          setLoading(false);
-          console.log(error);
-          alert('Ahh, something went wrong. Please try again.');
-        }
-      );
+Name: ${form.name}
+Email: ${form.email}
+Message: ${form.message}`;
+    const whatsappUrl = `https://wa.me/254718463900?text=${encodeURIComponent(whatsappMessage)}`;
+
+    window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+    setLoading(false);
+    setForm({
+      name: '',
+      email: '',
+      message: '',
+    });
   };
 
   return (
@@ -83,7 +60,6 @@ const Contact = () => {
      </div>
 
      <form
-       ref={formRef}
        onSubmit={handleSubmit}
        className="space-y-4 "
      >

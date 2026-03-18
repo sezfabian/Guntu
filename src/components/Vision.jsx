@@ -51,7 +51,7 @@ const Vision = () => {
   // Remove visionMissionData and replace with challenge data
   const challenge = {
     title: "The Challenge",
-    description: "Africa's digital market is experiencing explosive growth. Yet, we face a critical gap: businesses often rely on expensive imported solutions that do not fit our unique context, or rely on outdated systems that limit their potential. Meanwhile, a young, motivated pool of digital talent is seeking opportunities with foreign companies because the local tech landscape doesn't match their-(our) ambitions.\n\n This is where Guntu IT Solutions comes in, crafting modern, future-proof solutions with our expertise, and connecting with exceptional local + global talent to deliver world-class tech and digital-media solutions to serve Africa and beyond while keeping our brightest minds home.",
+    description: "Africa's digital market is experiencing explosive growth. Yet, we face a critical gap: businesses often rely on expensive imported solutions that do not fit our unique context, or on outdated systems that limit their potential. At the same time, many communities still face literacy barriers that make digital tools and vital information harder to access.\n\nThis is where Guntu IT Solutions comes in: we solve business challenges with modern, future-proof technology and use AI to make products, services, and knowledge more accessible. By combining local insight with global-standard execution, we build practical digital solutions that help businesses grow while helping bridge the literacy gap.",
     icon: " 🧩"
   };
 

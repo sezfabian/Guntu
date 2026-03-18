@@ -49,6 +49,9 @@ const Hero = () => {
           We craft future-ready solutions,<br className='sm:block hidden' />
           for future-proof results.
           </p>
+          <p className='mt-6 max-w-lg text-[15px] leading-[28px] text-secondary'>
+            We solve business challenges with modern technology and use AI to help you bridge the technical literacy gap.
+          </p>
         </div>
       </div>
       <div className="hidden lg:h-150 xl:h-full sm:hidden lg:block lg:mt-20 lg:ms-140 xl:ms-160">

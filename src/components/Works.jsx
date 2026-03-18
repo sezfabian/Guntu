@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { styles } from '../styles';
-import { farm, munjiti } from '../assets';
+import { endoville, farm, munjiti } from '../assets';
 import ScrollArrow from './Scroll';
 
 const ProjectCard = ({ project, index, viewportTopY }) => {
@@ -110,6 +110,22 @@ const ProjectCard = ({ project, index, viewportTopY }) => {
 
 const Works = () => {
   const projects = [
+    {
+      title: "Endoville Health",
+      description: "A modern wellness ecommerce platform for Endoville Health, built to showcase premium supplements and vitamins with a clean shopping experience, fast performance, and seamless customer engagement across the USA and Kenya.",
+      category: "Ecommerce Platform",
+      color: "#1D4ED8",
+      textcolor: "#FFFFFF",
+      image: endoville,
+      liveUrl: "https://endovillehealth.com/",
+      githubUrl: null,
+      technologies: ["Django", "Next.js", "shadcn/ui", "Zensical", "TanStack Query", "Zoho Services", "DigitalOcean"],
+      features: [
+        "Responsive storefront for supplements and wellness products",
+        "Zoho-powered customer email and messaging integrations",
+        "Fast product data fetching with TanStack Query"
+      ]
+    },
     {
       title: "Track Your Farm",
       description: "A comprehensive farm management platform that helps farmers run their operations like CEOs. The system tracks animals, health records, expenses, feeds, and production with AI-powered health diagnosis and financial analytics.",
