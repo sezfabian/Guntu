@@ -58,7 +58,7 @@ const Hero = () => {
           <ComputersCanvas/>
       </div>
 
-      <div className='absolute bottom-0 top-90 sm:top-80 md:top-40 md:ms-50 w-full h-full  justify-center items-center'>
+      <div className='absolute bottom-0 top-120 sm:top-80 md:top-40 md:ms-50 w-full h-full  justify-center items-center'>
         <div className="h-120 sm:h-150 w-full lg:hidden">
           <ComputersCanvas/>
         </div>
