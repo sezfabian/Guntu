@@ -221,7 +221,7 @@ const Vision = () => {
             <p className='text-secondary text-[16px]'>Years Experience</p>
           </motion.div>
           <motion.div variants={fadeIn("up", "spring", 0.2, 0.75)} className='text-center'>
-            <h4 className='text-[#EF6304] font-bold text-[32px]'>3+</h4>
+            <h4 className='text-[#EF6304] font-bold text-[32px]'>11</h4>
             <p className='text-secondary text-[16px]'>Projects Delivered</p>
           </motion.div>
           <motion.div variants={fadeIn("up", "spring", 0.3, 0.75)} className='text-center'>
